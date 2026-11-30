@@ -100,7 +100,7 @@ I enjoy the front-end work people remember: 3D they can play with, scroll animat
   </tr>
   <tr>
     <td><b>3D &amp; motion</b></td>
-    <td><img src="https://skillicons.dev/icons?i=threejs&perline=8" alt="three.js" height="40"> &nbsp; GSAP, ScrollTrigger, Lenis</td>
+    <td><img src="https://skillicons.dev/icons?i=threejs&perline=8" alt="three.js" height="40" align="middle"> &nbsp; GSAP, ScrollTrigger, Lenis</td>
   </tr>
   <tr>
     <td><b>Back-end</b></td>
@@ -112,7 +112,7 @@ I enjoy the front-end work people remember: 3D they can play with, scroll animat
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,supabase&perline=8" alt="MySQL, Supabase" height="40"> &nbsp; Microsoft SQL Server</td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,supabase&perline=8" alt="MySQL, Supabase" height="40" align="middle"> &nbsp; Microsoft SQL Server</td>
   </tr>
   <tr>
     <td><b>Deploy &amp; tools</b></td>
@@ -123,12 +123,12 @@ I enjoy the front-end work people remember: 3D they can play with, scroll animat
 ## On GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=agha-ajab-khan&show_icons=true&hide_border=true&hide_rank=false&include_all_commits=true&bg_color=0b0d12&title_color=ffb547&text_color=c9cdd4&icon_color=ffb547&ring_color=ffb547&custom_title=Activity">
-  <img alt="GitHub activity for agha-ajab-khan" src="https://github-readme-stats.vercel.app/api?username=agha-ajab-khan&show_icons=true&hide_border=true&hide_rank=false&include_all_commits=true&bg_color=faf9f6&title_color=b8620a&text_color=3b4049&icon_color=b8620a&ring_color=b8620a&custom_title=Activity" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=agha-ajab-khan&show_icons=true&hide_border=true&hide_rank=false&include_all_commits=true&disable_animations=true&bg_color=0b0d12&title_color=ffb547&text_color=c9cdd4&icon_color=ffb547&ring_color=ffb547&custom_title=Activity">
+  <img alt="GitHub activity for agha-ajab-khan" src="https://github-readme-stats.vercel.app/api?username=agha-ajab-khan&show_icons=true&hide_border=true&hide_rank=false&include_all_commits=true&disable_animations=true&bg_color=faf9f6&title_color=b8620a&text_color=3b4049&icon_color=b8620a&ring_color=b8620a&custom_title=Activity" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=agha-ajab-khan&layout=compact&hide_border=true&langs_count=6&bg_color=0b0d12&title_color=ffb547&text_color=c9cdd4&custom_title=Languages">
-  <img alt="Most used languages for agha-ajab-khan" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agha-ajab-khan&layout=compact&hide_border=true&langs_count=6&bg_color=faf9f6&title_color=b8620a&text_color=3b4049&custom_title=Languages" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=agha-ajab-khan&layout=compact&hide_border=true&disable_animations=true&langs_count=6&bg_color=0b0d12&title_color=ffb547&text_color=c9cdd4&custom_title=Languages">
+  <img alt="Most used languages for agha-ajab-khan" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agha-ajab-khan&layout=compact&hide_border=true&disable_animations=true&langs_count=6&bg_color=faf9f6&title_color=b8620a&text_color=3b4049&custom_title=Languages" height="165">
 </picture>
 
 ## Get in touch
