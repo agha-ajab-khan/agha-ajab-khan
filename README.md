@@ -6,7 +6,6 @@
 
 <p>
   <a href="mailto:aghashahraizkhan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-aghashahraizkhan%40gmail.com-ffb547?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1d24"></a>
-  <a href="https://wa.me/923201331815"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-%2B92%20320%201331815-ffb547?style=flat-square&logo=whatsapp&logoColor=white&labelColor=1a1d24"></a>
   <img alt="Based in Karachi, Pakistan" src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-ffb547?style=flat-square&labelColor=1a1d24">
 </p>
 
@@ -133,4 +132,4 @@ I enjoy the front-end work people remember: 3D they can play with, scroll animat
 
 ## Get in touch
 
-The fastest way to reach me is email at [aghashahraizkhan@gmail.com](mailto:aghashahraizkhan@gmail.com), or message me on [WhatsApp](https://wa.me/923201331815).
+The fastest way to reach me is email at [aghashahraizkhan@gmail.com](mailto:aghashahraizkhan@gmail.com).
