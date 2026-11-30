@@ -2,7 +2,6 @@
 
 I'm a Software Engineering student at Aptech Star Gate in Karachi, and I freelance as a web developer. I've built sites for clients outside Pakistan.
 
-I like knowing what's actually happening behind the code, not just whether it works. That makes bugs much quicker to track down.
 
 ### Projects
 
